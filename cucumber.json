@@ -1,0 +1,1 @@
+{ "default": { "import": ["features/step_definitions/*.mjs"], "format": ["progress", "summary"], "strict": true } }

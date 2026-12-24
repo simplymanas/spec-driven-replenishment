@@ -1,0 +1,21 @@
+{
+  "name": "spec-driven-replenishment",
+  "version": "1.0.0",
+  "description": "A worked example of spec-driven development: spec, design doc, Gherkin scenarios, property tests and a traceability check, for a nightly grocery replenishment rule.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Manas Dash (https://github.com/simplymanas)",
+  "engines": { "node": ">=22.12" },
+  "bin": { "replenish-plan": "bin/plan.mjs" },
+  "scripts": {
+    "test": "npm run trace && npm run bdd && npm run unit",
+    "bdd": "cucumber-js",
+    "unit": "node --test \"test/*.test.mjs\"",
+    "trace": "node scripts/check-traceability.mjs",
+    "example": "node bin/plan.mjs examples/tonight.json"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^11.3.0",
+    "fast-check": "^5.0.1"
+  }
+}

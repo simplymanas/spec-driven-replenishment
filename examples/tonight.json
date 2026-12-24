@@ -1,0 +1,10 @@
+[
+  { "sku": "MLK-01", "forecast": 48, "safetyStock": 12, "onHand": 20, "inTransit": 0, "caseSize": 12, "capacity": 84, "countAgeHours": 2, "lifeOnArrivalDays": 5 },
+  { "sku": "YOG-02", "forecast": 30, "safetyStock": 6, "onHand": 30, "inTransit": 0, "caseSize": 12, "capacity": 84, "countAgeHours": 2, "lifeOnArrivalDays": 6 },
+  { "sku": "RDM-11", "forecast": 120, "safetyStock": 20, "onHand": 10, "inTransit": 0, "caseSize": 12, "capacity": 84, "countAgeHours": 3, "lifeOnArrivalDays": 4 },
+  { "sku": "SAL-07", "forecast": 20, "safetyStock": 4, "onHand": 0, "inTransit": 0, "caseSize": 6, "capacity": 60, "countAgeHours": 1, "lifeOnArrivalDays": 3 },
+  { "sku": "CHS-04", "forecast": 36, "safetyStock": 6, "onHand": 12, "inTransit": 0, "caseSize": 6, "capacity": 72, "countAgeHours": 9, "lifeOnArrivalDays": 20 },
+  { "sku": "JUC-09", "forecast": 24, "safetyStock": 6, "onHand": -4, "inTransit": 0, "caseSize": 6, "capacity": 60, "countAgeHours": 2, "lifeOnArrivalDays": 10 },
+  { "sku": "SND-03", "forecast": 40, "safetyStock": 8, "onHand": 5, "inTransit": 0, "caseSize": 8, "capacity": 64, "countAgeHours": 2, "lifeOnArrivalDays": 1 },
+  { "sku": "HUM-05", "forecast": 18, "safetyStock": 4, "onHand": 6, "inTransit": 0, "caseSize": 6, "countAgeHours": 2, "lifeOnArrivalDays": 7 }
+]
