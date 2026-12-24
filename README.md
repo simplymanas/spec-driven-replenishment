@@ -44,4 +44,4 @@ They're the examples half of a spec already. What Gherkin can't hold: properties
 
 ## Licence
 
-MIT. Written by Manas Dash ([@simplymanas](https://github.com/simplymanas)), with Claude Code.
+MIT. Written by Manas Dash ([@simplymanas](https://github.com/simplymanas)).
